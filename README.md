@@ -11,3 +11,18 @@
 
 ## المواضيع
 ا, ل, د, ع, و
+
+<!-- book-links-start -->
+## روابط الكتاب
+
+- [المصدر الرسمي للحقوق](https://www.al-badr.net/ebook/21)
+- [GitHub](https://github.com/da3wabooks/makanat-al-dawah)
+- [Internet Archive](https://archive.org/details/makanat-al-dawah-266)
+- [Zenodo](https://zenodo.org/records/24641682)
+- [Telegram](https://t.me/arabicfreebooks/2099)
+- [Hugging Face — نسخة الكتاب](https://huggingface.co/datasets/Youssef838/arabic-islamic-book-266)
+- [Hugging Face — المجموعة](https://huggingface.co/datasets/Youssef838/arabic-islamic-books/tree/main/pdfs/266)
+- [Kaggle — نسخة الكتاب](https://www.kaggle.com/datasets/youssefessam838/arabic-islamic-book-266)
+- [Kaggle — المجموعة](https://www.kaggle.com/datasets/youssefessam838/arabic-islamic-books)
+- [صفحة الكتاب على الموقع](https://da3wabooks.github.io/book/266.html)
+<!-- book-links-end -->
