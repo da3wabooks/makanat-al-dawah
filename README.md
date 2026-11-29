@@ -20,6 +20,7 @@
 - [Internet Archive](https://archive.org/details/makanat-al-dawah-266)
 - [Zenodo](https://zenodo.org/records/24641682)
 - [Telegram](https://t.me/arabicfreebooks/2099)
+- [Blogger](https://isalamicarabicbooks.blogspot.com/2026/11/blog-post_28.html)
 - [Hugging Face — نسخة الكتاب](https://huggingface.co/datasets/Youssef838/arabic-islamic-book-266)
 - [Hugging Face — المجموعة](https://huggingface.co/datasets/Youssef838/arabic-islamic-books/tree/main/pdfs/266)
 - [Kaggle — نسخة الكتاب](https://www.kaggle.com/datasets/youssefessam838/arabic-islamic-book-266)
